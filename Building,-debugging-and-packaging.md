@@ -1,4 +1,3 @@
-
 ## Supported IDEs
 
 - **MonoDevelop / Xamarin Studio**

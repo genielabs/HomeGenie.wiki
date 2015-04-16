@@ -1,6 +1,6 @@
 Core Develompent
 
-* [[Core Building]]
+* [[Building, debugging and packaging]]
 
 Drivers Development
 
