@@ -1,10 +1,12 @@
 Core Develompent
 
+* Architecture
 * [[Building, debugging and packaging]]
 
-Drivers Development
+Interfaces
 
-* Architecture
+* Built-in
+* Additional drivers
+* Creating an additional driver
 * Driver template project
-* Creating an importable driver package
 * Creating widgets
