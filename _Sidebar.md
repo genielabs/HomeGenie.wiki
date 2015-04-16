@@ -5,8 +5,8 @@ Core Develompent
 
 Interfaces
 
-* Built-in interface drivers
-* Additional drivers
-* Creating an additional driver
-* Driver template project
+* Built-in interfaces
+* Additional interfaces
+* Creating an interface
+* Interface template project
 * Creating widgets
