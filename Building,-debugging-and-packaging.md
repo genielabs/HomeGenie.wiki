@@ -17,11 +17,11 @@
 - Build/Debug the main *HomeGenie* project
 - no setup packaging currently supported for Mac
 
-## Debugging remotely on Mono
+## Debugging remotely on Mono platforms
 
-To debug mono remotely on Mono (Xamarin Studio / Monodevelop) follow these steps:
+To debug with Xamarin Studio / Monodevelop on a remote server where HomeGenie is running (eg. Ubuntu, Debian Raspberry Pi, etc..) follow these steps:
 
-1. In *startup_debug.sh* replace the IP on lines 13 and 16 from *10.0.1.10* to the actual IP address of your remote Linux server (Ubuntu, Debian Raspberry Pi, etc..).
+1. In *startup_debug.sh* replace the IP on lines 13 and 16 from *10.0.1.10* to the actual IP address of your remote Linux server.
 
 2. Start HG from the console using *startup_debug.sh*
 
