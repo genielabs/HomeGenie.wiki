@@ -17,7 +17,7 @@
 - Build/Debug the main *HomeGenie* project
 - no setup packaging currently supported for Mac
 
-## Debugging remotely on Mono platforms
+## Remote debugging on Mono platforms
 
 To debug with Xamarin Studio / Monodevelop on a remote server where HomeGenie is running (eg. Ubuntu, Debian Raspberry Pi, etc..) follow these steps:
 
