@@ -4,7 +4,7 @@
 
 [Web API](http://homegenie.it/docs/api/overview.html)
 
-Core Develompent
+Developing HomeGenie
 
 * [[Architecture]]
 * [[Building, debugging and packaging]]
