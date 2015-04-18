@@ -2,7 +2,7 @@
 
 [Using HomeGenie](http://homegenie.it/docs/quickstart.php)
 
-[Web API](www.homegenie.it/docs/api/overview.html)
+[Web API](http://homegenie.it/docs/api/overview.html)
 
 Core Develompent
 
