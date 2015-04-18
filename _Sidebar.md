@@ -5,7 +5,7 @@ Core Develompent
 * [[Architecture]]
 * [[Building, debugging and packaging]]
 
-Interfaces
+MIG Interfaces
 
 * Built-in interfaces
 * Additional interfaces
