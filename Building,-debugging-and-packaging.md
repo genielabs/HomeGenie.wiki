@@ -1,3 +1,9 @@
+## Supported IDEs
+
+- **MonoDevelop / Xamarin Studio**
+- **Microsoft Visual Studio**
+
+
 ## Building and packaging
 
 **Linux**
