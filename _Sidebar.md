@@ -1,6 +1,6 @@
 Core Develompent
 
-* Architecture
+* [[Architecture]]
 * [[Building, debugging and packaging]]
 
 Interfaces
