@@ -1,11 +1,6 @@
 [[Home]]
 
-Using HomeGenie
-
-Automation Program Engine
-
-* Automation Program Plugins (APP)
-* Widgets
+[Using HomeGenie](http://homegenie.it/docs/getting_started.php)
 
 Core Develompent
 
