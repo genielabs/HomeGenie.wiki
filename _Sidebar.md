@@ -1,3 +1,5 @@
+[[Home]]
+
 Core Develompent
 
 * [[Architecture]]
