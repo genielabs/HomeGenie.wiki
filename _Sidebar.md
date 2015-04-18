@@ -1,6 +1,6 @@
 [[Home]]
 
-[Using HomeGenie](http://homegenie.it/docs/quickstart.php)
+[User Documentation](http://homegenie.it/docs/quickstart.php)
 
 [Web API](http://homegenie.it/docs/api/overview.html)
 
