@@ -1,6 +1,8 @@
 [[Home]]
 
-[Using HomeGenie](http://homegenie.it/docs/getting_started.php)
+[Using HomeGenie](http://homegenie.it/docs/quickstart.php)
+
+[Web API](www.homegenie.it/docs/api/overview.html)
 
 Core Develompent
 
