@@ -1,3 +1,3 @@
-# HomeGenie Documentation
+# Documentation
 
 http://genielabs.github.io/HomeGenie
