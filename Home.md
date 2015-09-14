@@ -1,9 +1,3 @@
-# About HomeGenie
+# HomeGenie Documentation
 
-....
-
-
-## Precompiled packages and install instructions
-
-**Windows, Mac, Linux and Raspberry Pi**:
-http://homegenie.it/download.php
+http://genielabs.github.io/HomeGenie
